@@ -2,6 +2,10 @@
 
 # Laravel Rust Markdown for Agents
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown-for-agents/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square)](LICENSE.md)
+
 Serve Markdown to AI agents from [Laravel for Rust](https://laravel.com/rust). A middleware converts `text/html` responses to `text/markdown` when the client's `Accept` header prefers Markdown. It keeps only the page's main content, adds YAML front matter (title, URL) and can send a `Content-Signal` header. Browsers keep getting HTML.
 
 Rust port of [jeffersongoncalves/laravel-markdown-for-agents](https://github.com/jeffersongoncalves/laravel-markdown-for-agents).
