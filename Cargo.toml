@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-markdown-for-agents"
+name = "jeffersongoncalves-laravel-rust-markdown-for-agents"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Serve Markdown to AI agents from Laravel for Rust: Accept negotia
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents"
 keywords = ["laravel", "markdown", "ai", "agents", "middleware"]
+
+[lib]
+name = "laravel_rust_markdown_for_agents"
 
 [dependencies]
 htmd = "0.7.0"

@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-markdown-for-agents](https://github.com
 
 ```toml
 [dependencies]
-laravel-rust-markdown-for-agents = "0.2"
+jeffersongoncalves-laravel-rust-markdown-for-agents = "0.2"
 ```
 
 ```rust
