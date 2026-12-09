@@ -1357,6 +1357,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-markdown-for-agents"
+version = "0.2.0"
+dependencies = [
+ "htmd",
+ "laravel-rust",
+ "scraper",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1884,17 +1895,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
-]
-
-[[package]]
-name = "laravel-rust-markdown-for-agents"
-version = "0.2.0"
-dependencies = [
- "htmd",
- "laravel-rust",
- "scraper",
- "serde_json",
- "tokio",
 ]
 
 [[package]]
