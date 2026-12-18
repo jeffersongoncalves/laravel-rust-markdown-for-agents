@@ -26,8 +26,7 @@ fn converts_main_with_front_matter() {
 }
 
 fn app() -> Application {
-    let mut env = Env::default();
-    env.set(vec![
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![
         (
             "APP_KEY".into(),
             "base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=".into(),
